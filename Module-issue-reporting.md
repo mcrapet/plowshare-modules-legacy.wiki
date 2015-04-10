@@ -1,4 +1,4 @@
-# Guide to Plowshare module issue reporting
+# Plowshare Module issue reporting
 
 ## Introduction
 
